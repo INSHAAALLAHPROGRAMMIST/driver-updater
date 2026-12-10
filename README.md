@@ -23,6 +23,10 @@ Drayver [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/) da
 - o'rnatilgan ishlab chiqaruvchi drayveridan yangiroq (drayver sanasi va versiyasi bo'yicha);
 - yuklangan faylning SHA-256 yig'indisi katalogdagi bilan bir xil.
 
+## Yuklab olish
+
+Tayyor `DriverUpdater.exe` [Releases](https://github.com/INSHAAALLAHPROGRAMMIST/driver-updater/releases/latest) sahifasida. Python o'rnatish shart emas. EXE raqamli imzolanmagan, shuning uchun Windows SmartScreen ogohlantirishi mumkin.
+
 ## Ishga tushirish
 
 Windows 10/11 va Python 3.10+ kerak.
