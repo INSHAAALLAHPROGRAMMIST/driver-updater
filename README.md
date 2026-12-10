@@ -78,10 +78,6 @@ Windows 10 (build 19045) noutbukida sinalgan: qurilmalarni o'qish, Windows Updat
 
 Jurnal: `%APPDATA%\DriverUpdater\driverup.log`.
 
-## Mualliflik
-
-Dastlabki bir fayllik variant Google Gemini bilan yozilgan; xatolarni topish, modullarga ajratish va sinovlar Anthropic Claude bilan qilingan.
-
 ## Litsenziya
 
 [Hippocratic License 3.0 va qo'shimcha shartlar](LICENSE).
