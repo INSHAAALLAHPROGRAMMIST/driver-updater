@@ -80,4 +80,4 @@ Jurnal: `%APPDATA%\DriverUpdater\driverup.log`.
 
 ## Litsenziya
 
-[Hippocratic License 3.0 va qo'shimcha shartlar](LICENSE).
+[Hippocratic License 3.0 va qo'shimcha shartlar](LICENSE) ([o'zbekcha tushuntirish](LICENSE-uz.md)).
