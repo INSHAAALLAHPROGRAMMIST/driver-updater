@@ -2,6 +2,8 @@
 
 Windows drayverlarini faqat rasmiy Microsoft manbalaridan yangilaydigan, reklamasiz va bepul dastur.
 
+<img src="docs/ekran-yangilash.png" width="420" alt="Driver Updater: yangilaş bölimi"> <img src="docs/ekran-qidiruv.png" width="420" alt="Driver Updater: drayver qidiriş"> <img src="docs/ekran-offline.png" width="420" alt="Driver Updater: internetsiz kompyuter"> <img src="docs/ekran-zaxira.png" width="420" alt="Driver Updater: zaxira">
+
 ## Nima qiladi
 
 | Sahifa | Imkoniyat |
